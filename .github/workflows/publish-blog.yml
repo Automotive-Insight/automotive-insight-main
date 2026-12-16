@@ -1,0 +1,41 @@
+name: Publish scheduled blog posts
+
+# Builds the blog and commits any post whose date has arrived (see _blog/README.md).
+# Cloudflare deploys the commit. Tue, Wed and Thu at about 7am Perth.
+on:
+  schedule:
+    - cron: '7 23 * * 1-3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: publish-blog
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Australia/Perth
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the blog
+        run: python3 _blog/build.py
+      - name: Commit posts that are due
+        run: |
+          git add blog _worker.js llms.txt
+          if git diff --cached --quiet; then
+            echo "Nothing due today"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish scheduled blog post"
+          git push
+      # GitHub switches off timers in public repos after 60 days without activity.
+      - name: Keep the timer on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/publish-blog.yml/enable"
