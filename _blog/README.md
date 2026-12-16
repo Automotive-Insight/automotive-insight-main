@@ -34,6 +34,14 @@ The build also refreshes the blog entries in the sitemap (inside
 `_worker.js`, between the `BLOG-SITEMAP` markers) and in `llms.txt`. Don't edit
 those blocks by hand.
 
+## Scheduled posts
+
+`.github/workflows/publish-blog.yml` runs the build every Tuesday, Wednesday and
+Thursday at about 7am Perth time and commits any post that has come due, which
+deploys the site. To move a post, change `datePublished` and `dateModified` in
+its source file. To publish one straight away, set today's date and run the
+workflow by hand from the Actions tab.
+
 ## Change the design
 
 - `templates/page.html` is the shared shell: head, tracking, booking modal,

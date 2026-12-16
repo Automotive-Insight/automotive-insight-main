@@ -13,3 +13,5 @@ _archive/**
 _archive
 _blog/**
 _blog
+.github/**
+.github
