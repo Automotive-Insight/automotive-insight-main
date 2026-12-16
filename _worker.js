@@ -23,9 +23,14 @@ const REDIRECTS = {
   // Old posts that now have a matching post on the new /blog/ (added 14/10/2026).
   '/before-you-tow-a-caravan/':                       '/blog/towing-caravan-car-check-perth/',
   '/what-to-look-for-when-buying-a-used-ev/':         '/ev-hybrid/',
-  '/buying-a-pre-owned-2020-toyota-camry-hybrid/':    '/blog/toyota-camry-hybrid-2021-2023-buying-guide/',
+  '/buying-a-pre-owned-2020-toyota-camry-hybrid/':    '/ev-hybrid/hybrid-servicing/',
   '/mitsubishi-outlander-phev/':                      '/blog/mitsubishi-outlander-phev-service-guide-perth/',
   '/pre-owned-mg4/':                                  '/ev-hybrid/',
+  // Pre-purchase and buying guide posts removed 16/12/2026.
+  '/blog/honda-crv-hybrid-buying-guide-perth/': '/ev-hybrid/hybrid-servicing/',
+  '/blog/toyota-camry-hybrid-2021-2023-buying-guide/': '/ev-hybrid/hybrid-servicing/',
+  '/blog/toyota-rav4-hybrid-buying-guide-perth/': '/ev-hybrid/hybrid-servicing/',
+  '/blog/pre-purchase-hybrid-inspection-perth/': '/ev-hybrid/hybrid-servicing/',
 };
 
 // ---------------------------------------------------------------------------
@@ -80,14 +85,10 @@ const SITEMAP_PAGES = [
   { url: '/blog/hybrid-car-servicing-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/european-car-servicing-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/towing-caravan-car-check-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
-  { url: '/blog/toyota-camry-hybrid-2021-2023-buying-guide', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/electric-vehicle-service-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/lexus-hybrid-servicing-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
-  { url: '/blog/honda-crv-hybrid-buying-guide-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/mitsubishi-outlander-phev-service-guide-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/fleet-vehicle-maintenance-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
-  { url: '/blog/toyota-rav4-hybrid-buying-guide-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
-  { url: '/blog/pre-purchase-hybrid-inspection-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   { url: '/blog/phev-servicing-perth', priority: '0.6', changefreq: 'monthly', lastmod: '2026-10-01' },
   // BLOG-SITEMAP:END
 ];
