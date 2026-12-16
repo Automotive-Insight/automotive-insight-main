@@ -170,7 +170,7 @@ index_schema = [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{DOMAIN}/"},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{DOMAIN}/blog/"}]},
 ]
-index_desc = "Servicing advice, buying guides and common faults from the Automotive Insight workshop in Shenton Park, Perth. European cars, hybrids and EVs, explained in plain English."
+index_desc = "Servicing advice, warning signs and common faults from the Automotive Insight workshop in Shenton Park, Perth. European cars, hybrids and EVs, explained in plain English."
 (ROOT / "blog").mkdir(exist_ok=True)
 (ROOT / "blog/index.html").write_text(fill(page,
     META_TITLE="Blog | Automotive Insight Shenton Park", DESCRIPTION=esc(index_desc), CANONICAL=f"{DOMAIN}/blog/",

@@ -13,8 +13,8 @@ generated from the source files in `_blog/posts/` by `_blog/build.py`. The
    - `description` is the meta description (~150 characters).
    - `category` is the topic shown on the card and used by the filter. Use an
      existing one where you can (`European cars`, `Hybrid servicing`,
-     `Buying guides`, `EV servicing`, `Fleet`, `Ownership`). Anything after a
-     `|` shows in the post's kicker only, e.g. `Buying guides | Toyota`.
+     `EV servicing`, `Fleet`, `Ownership`). Anything after a `|` shows in the
+     post's kicker only, e.g. `European cars | BMW`.
    - `tagline` is the hero subheading and the card excerpt.
    - `datePublished` / `dateModified` are `YYYY-MM-DD`. A post dated in the
      future is skipped until the build is run on or after that date.
